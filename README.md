@@ -6,6 +6,8 @@
 
 Longtime builder on an **endless quest for knowledge**. Over 15 years working across front end and back end - process automation, integrations, email and marketing automation, e-commerce, web platforms, and enterprise Salesforce (where I currently lead a team of developers bringing AI into our day-to-day engineering work). Basically all of it. Now I'm conquering emerging AI tech, which naturally lacks a frontend - so here I am!
 
+As AI changes our world - from the way we learn to the way we shop and exchange payments, the way we secure systems, and the speed that we build them and patch them - I'm happy to be here for it.
+
 Outside of tech - I have a passion for music and enjoy singing my heart out when nobody is around to hear - just like I love building cool stuff late at night when everyone else has gone to bed.
 
 Right now I'm digging into:
