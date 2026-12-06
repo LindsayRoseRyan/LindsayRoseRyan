@@ -6,7 +6,7 @@
 
 Longtime builder on an **endless quest for knowledge**, currently leading a team of Salesforce developers as we bring AI into our day-to-day engineering work.
 
-Outside of tech, I have a passion for music and enjoy singing my heart out when nobody is around to hear, just like I love building cool stuff late at night when everyone else has gone to bed.
+Outside of tech - I have a passion for music and enjoy singing my heart out when nobody is around to hear - just like I love building cool stuff late at night when everyone else has gone to bed.
 
 Right now I'm digging into:
 
