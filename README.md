@@ -4,7 +4,7 @@
 
 # Hi, I'm Lindsay 👋
 
-Longtime builder on an **endless quest for knowledge**—from tinkering with C and HTML 4.0 in the late '90s to leading a team of Salesforce developers into an AI-empowered era of software engineering.
+Longtime builder on an **endless quest for knowledge**, currently leading a team of Salesforce developers into an AI-empowered era of software engineering.
 
 Building with **Claude** and **Gemini** has fundamentally changed how I design and ship software. Right now I'm focused on where interfaces and autonomous systems are headed next:
 
