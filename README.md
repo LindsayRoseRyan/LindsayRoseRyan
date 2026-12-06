@@ -1,20 +1,22 @@
 <p align="center">
-  <img src="./banner.jpg" alt="All Projects Are Invite-Only - Lindsay Rose Ryan" width="100%" />
+  <img src="./banner.jpg" alt="Welcome to My Digital Workshop - Current Projects Are Invite-Only - Lindsay Rose Ryan" width="100%" />
 </p>
 
 # Hi, I'm Lindsay 👋
 
 Longtime builder on an **endless quest for knowledge**, currently leading a team of Salesforce developers as we bring AI into our day-to-day engineering work.
 
-Working with **Claude** and **Gemini** has completely changed how I design and ship software. Right now I'm focused on:
+Outside of code, I explore melodies on guitar and sing my heart out when nobody's around to hear. Similarly, most of my side-project building happens on quiet nights and weekends after everyone else goes to bed.
 
-- 🤖 **Applied AI & Agentic Systems:** Self-hosted agents (**OpenClaw**), multi-agent workflows with strict guardrails, vision pipelines, and `MCP`.
-- 🔬 **What I'm Digging Into Lately:** How LLMs work under the hood, running local models with **Ollama**, and early agentic commerce specs (`A2A` / `UCP`).
-- 🤝 **Accessibility in Tech & Real Life:** Making sure agentic, voice, and multimodal interfaces include everyone from day one.
+Right now I'm digging into:
+
+- 🤖 **Applied AI & Agentic Systems:** Building with Claude and Gemini, self-hosted agents (**OpenClaw**), multi-agent workflows with real guardrails, vision pipelines, and `MCP`.
+- 🔬 **Under the Hood & What's Next:** Learning LLM mechanics, running open models locally with **Ollama**, and experimenting with agentic commerce (`A2A` / `UCP`).
+- 🤝 **Accessibility in Tech & Real Life:** Making sure web, voice, and multimodal agentic interfaces stay genuinely usable for everyone from day one.
 
 ---
 
-Most of my active builds are **private and invite-only**, with this profile reserved for cleaned-up blueprints and multi-agent examples *(more coming soon)*. Read my full story and tech stack on **[lindsayroseryan.com](https://lindsayroseryan.com)**, or connect and send a message on LinkedIn!
+Active builds stay **private and invite-only**, with this profile reserved for cleaned-up blueprints and templates *(more coming soon)*. Read my story and plain-English **Rose Notes** on **[lindsayroseryan.com](https://lindsayroseryan.com)**, or connect and send a message on LinkedIn!
 
-[![Website](https://img.shields.io/badge/lindsayroseryan.com-Full%20Bio%20%26%20Stack-0b0e1a?style=for-the-badge&logo=googlechrome&logoColor=5eead4)](https://lindsayroseryan.com)
+[![Website](https://img.shields.io/badge/lindsayroseryan.com-Story%20%26%20Rose%20Notes-0b0720?style=for-the-badge&logo=googlechrome&logoColor=5ffbf1)](https://lindsayroseryan.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20%26%20Message-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lindsayroseryan)
