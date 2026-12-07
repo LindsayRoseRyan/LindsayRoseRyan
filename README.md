@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Welcome to My Digital Workshop - Current Projects Are Invite-Only - Rose's Digital Workshop" width="100%" />
+  <img src="./banner.jpg" alt="Welcome to My Digital Workshop" width="100%" />
 </p>
 
 # Hi, I'm Rose 👋
