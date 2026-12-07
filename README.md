@@ -6,9 +6,8 @@
 
 Longtime builder on an **endless quest for knowledge**. I got into programming as a kid in the late '90s, tinkering with C and falling in love with the craft and technology in general. I've been building ever since - front end, back end, and everything in between.
 
-As AI changes the way we build systems and how we think about accessibility, privacy, and trust - I'm excited to be here for it. Outside of tech, I love making music and singing my heart out when nobody is around to hear - just like I love building cool stuff late at night when everyone else has gone to bed.
+As AI changes the way we build systems and how we think about accessibility, privacy, and trust - I'm excited to be here for it. Outside of tech, I love making music and singing my heart out when nobody is around to hear.
 
----
 
 Most of my active builds stay **private and invite-only**. You can read my full story, plain-English **[Rose Notes](https://lindsayroseryan.com/notes/)**, and public **[Human + Agent First Blueprints](https://lindsayroseryan.com/blueprints/)** over at **[lindsayroseryan.com](https://lindsayroseryan.com)** (or grab the agent index at **[llms.txt](https://lindsayroseryan.com/llms.txt)**). Want to swap notes? Say hi on LinkedIn!
 
