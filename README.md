@@ -9,8 +9,4 @@ Longtime builder on an **endless quest for knowledge**. I got into programming a
 As AI changes the way we build systems and how we think about accessibility, privacy, and trust - I'm excited to be here for it. Outside of tech, I love making music and singing my heart out when nobody is around to hear.
 
 
-Most of my active builds stay **private and invite-only**. You can browse my public **[Accessible Blueprints](https://github.com/LindsayRoseRyan/accessible-blueprints)** right here on GitHub, or read my full story, plain-English **[Rose Notes](https://lindsayroseryan.com/notes/)**, and interactive blueprints over at **[lindsayroseryan.com](https://lindsayroseryan.com)** (or grab the agent index at **[llms.txt](https://lindsayroseryan.com/llms.txt)**). Want to swap notes? Say hi on LinkedIn!
-
-[![Website](https://img.shields.io/badge/lindsayroseryan.com-Digital%20Workshop-0b0720?style=for-the-badge&logo=googlechrome&logoColor=5ffbf1)](https://lindsayroseryan.com)
-[![Blueprints](https://img.shields.io/badge/Blueprints-Human%20%2B%20Agent%20First-1b1440?style=for-the-badge&logo=markdown&logoColor=6ef7b2)](https://lindsayroseryan.com/blueprints/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20%26%20Message-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lindsayroseryan)
+Most of my active builds stay **private and invite-only**. You can browse my public **[Accessible Blueprints](https://github.com/LindsayRoseRyan/accessible-blueprints)** right here on GitHub, or read my full story, plain-English **[Rose Notes](https://lindsayroseryan.com/notes/)**, and interactive blueprints over at **[lindsayroseryan.com](https://lindsayroseryan.com)** (or grab the agent index at **[llms.txt](https://lindsayroseryan.com/llms.txt)**). Want to swap notes? Say hi on **[LinkedIn](https://www.linkedin.com/in/lindsayroseryan)**!
