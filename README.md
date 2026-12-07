@@ -4,7 +4,7 @@
 
 # Hi, I'm Rose 👋
 
-Longtime builder on an **endless quest for knowledge**. I got into programming as a kid in the late '90s, tinkering with C, grabbing an HTML 4.0 reference book from the center aisle at BJ's, and falling in love with programming and technology in general. I've been building across the web ever since - front end, back end, and everything in between - all the way to today's agentic experiences.
+Longtime builder on an **endless quest for knowledge**. I got into programming as a kid in the late '90s, tinkering with C and falling in love with the craft and technology in general. I've been building ever since - front end, back end, and everything in between.
 
 As AI changes the way we build systems and how we think about accessibility, privacy, and trust - I'm excited to be here for it. Outside of tech, I love making music and singing my heart out when nobody is around to hear - just like I love building cool stuff late at night when everyone else has gone to bed.
 
