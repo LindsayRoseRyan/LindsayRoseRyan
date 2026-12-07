@@ -1,24 +1,29 @@
 <p align="center">
-  <img src="./banner.jpg" alt="Welcome to My Digital Workshop - Current Projects Are Invite-Only - Lindsay Rose Ryan" width="100%" />
+  <img src="./banner.jpg" alt="Welcome to My Digital Workshop - Current Projects Are Invite-Only - Rose's Digital Workshop" width="100%" />
 </p>
 
-# Hi, I'm Lindsay 👋
+# Hi, I'm Rose 👋
 
-Longtime builder on an **endless quest for knowledge**. Over 15 years working across front end and back end - process automation, integrations, email and marketing automation, e-commerce, web platforms, and enterprise Salesforce (where I currently lead a team of developers bringing AI into our day-to-day engineering work). Basically all of it. Now I'm conquering emerging AI tech, which naturally lacks a frontend - so here I am!
+Longtime builder on an **endless quest for knowledge**. I got into programming as a kid in the late '90s tinkering with C and an HTML 4.0 reference book from the center aisle at BJ's, and I've been building across the web ever since - front end, back end, and everything in between - all the way to today's agentic experiences.
 
-As AI changes our world - from the way we learn to how we handle privacy, security, commerce, payments, content management, and contact relationship management, and the speed that we build systems and patch them - I'm just happy to be here for the fun!
+As AI changes the way we build systems and how we think about accessibility, privacy, and trust - I'm excited to be here for it. Outside of tech, I love making music and singing my heart out when nobody is around to hear - just like I love building cool stuff late at night when everyone else has gone to bed.
 
-Outside of tech - I have a passion for music and enjoy singing my heart out when nobody is around to hear - just like I love building cool stuff late at night when everyone else has gone to bed.
+### Two Rules I Build By
+1. **Accessibility first:** Give people real options for how they read, navigate, and interact - the exact same clarity makes things work better for AI agents too.
+2. **Privacy, trust, and clear boundaries from day one:** Keep consent, safety, and sensible defaults baked in from the start, never bolted on later.
 
-Right now I'm digging into:
-
-- 🤖 **Applied AI & Agentic Systems:** Building with Claude and Gemini, self-hosted agents (**OpenClaw**), multi-agent workflows with real guardrails, vision pipelines, and `MCP`.
-- 🔬 **Under the Hood & What's Next:** Learning LLM mechanics, running open models locally with **Ollama**, and experimenting with agentic commerce (`A2A` / `UCP`).
-- 🤝 **Accessibility in Tech & Real Life:** Making sure web, voice, and multimodal agentic interfaces stay genuinely usable for everyone from day one.
+### What I'm Into Right Now
+- **Building With Agents:** Using Claude and Gemini day to day, figuring out how to get multiple agents working together without making a mess, and hooking them into real tools with `MCP`.
+- **LLMs & How They Tick:** Learning how LLMs actually work under the hood, trying out all kinds of models (including running open ones locally with **Ollama**), and seeing what each one is actually good at.
+- **Agentic Interaction:** Seeing what happens as agents start talking back and forth with us and with each other, from simple everyday help to shopping and payments with `A2A` and `UCP` and whatever comes next.
+- **Tinkering for Fun:** Self-hosting side projects, making tiny game add-ons, and writing plain-English [Rose Notes](https://lindsayroseryan.com/notes/) along the way.
 
 ---
 
-Active builds stay **private and invite-only**, with this profile reserved for cleaned-up blueprints and templates *(more coming soon)*. Read my story and plain-English **Rose Notes** on **[lindsayroseryan.com](https://lindsayroseryan.com)**, or connect and send a message on LinkedIn!
+I'm grateful to enjoy this line of work because there is no end to what can be learned. Since I believe in accessibility through and through, I want to make this tech easier to approach for both people and agents by sharing my **[Rose Notes](https://lindsayroseryan.com/notes/)** and public **[Human + Agent Blueprints](https://lindsayroseryan.com/blueprints/)** (also available in clean Markdown via **[llms.txt](https://lindsayroseryan.com/llms.txt)**).
 
-[![Website](https://img.shields.io/badge/lindsayroseryan.com-Story%20%26%20Rose%20Notes-0b0720?style=for-the-badge&logo=googlechrome&logoColor=5ffbf1)](https://lindsayroseryan.com)
+Most of my active builds stay **private and invite-only**, with this profile and my site reserved for cleaned-up blueprints and examples. Want to swap notes? Say hi on LinkedIn!
+
+[![Website](https://img.shields.io/badge/lindsayroseryan.com-Digital%20Workshop-0b0720?style=for-the-badge&logo=googlechrome&logoColor=5ffbf1)](https://lindsayroseryan.com)
+[![Blueprints](https://img.shields.io/badge/Blueprints-Human%20%2B%20Agent%20First-1b1440?style=for-the-badge&logo=markdown&logoColor=6ef7b2)](https://lindsayroseryan.com/blueprints/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20%26%20Message-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lindsayroseryan)
